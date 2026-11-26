@@ -13,7 +13,7 @@ export const main = sdk.setupMain(async ({ effects }) => {
         null,
         'proxy-sub',
       ),
-      exec: { command: ['proxy-rs'] },
+      exec: { command: ['proxy-rs'], env: { RUST_LOG: 'warn' } },
       ready: {
         display: null,
         fn: () =>
