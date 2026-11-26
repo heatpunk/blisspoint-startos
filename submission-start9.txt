@@ -1,0 +1,20 @@
+To: submissions@start9.com
+Subject: Blisspoint SDK 3 submission, follow-up to issue #5
+
+Hi Matt and the Start9 team,
+
+The standalone SDK 3 package requested in Start9-Community/blisspoint#5 is ready for your review:
+https://github.com/heatpunk/blisspoint-startos
+
+The package consumes the published multi-architecture Blisspoint 0.6.1 image, including upstream PRs #73 and #75. Both ARM64 and x86_64 packages passed GitHub Actions:
+https://github.com/heatpunk/blisspoint-startos/actions/runs/38934156966
+
+Downloadable package version 0.6.1:0:
+https://github.com/heatpunk/blisspoint-startos/releases/tag/v0.6.1_0-test.1
+
+I confirmed that 0.6.1:0 installs successfully on my StartOS device. The preceding 0.6.0:2 package also installed and worked. Backup/restore and uninstall/reinstall testing have not been confirmed.
+
+Please fork the package repository into Start9-Community/blisspoint-startos and review it for the Community Registry pipeline, following your documented submission process. My earlier issue comment incorrectly requested a transfer invitation; no ownership transfer is needed.
+
+Best,
+Marcus (heatpunk)
