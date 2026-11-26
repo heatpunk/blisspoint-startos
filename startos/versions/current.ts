@@ -1,10 +1,10 @@
 import { IMPOSSIBLE, VersionInfo } from '@start9labs/start-sdk'
 
 export const current = VersionInfo.of({
-  version: '0.6.5:4',
+  version: '0.6.5:5',
   releaseNotes: {
     en_US:
-      'TEST BUILD. Adds auth-aware stats polling: BraiinsOS firmware (e.g. an S9) hides all stats behind a login, so Blisspoint now sends your stored (encrypted) miner password with stats requests. If none is stored, the app asks for it in a dialog. Fixes empty readouts and dead pause/resume on BraiinsOS. Note: no power-target slider for BraiinsOS 22.05 (asic-rs reports no power-tuning capability). Also includes test.4 (live readouts without power control, poll timeout 15s) and test.3 (LAN scan of 192.168.0.0/21 + 10.0.0.0/21, manual IP/CIDR add, parallel scans). Sideload only; not published to any registry.',
+      'TEST BUILD. Password prompt now shows which miner it is asking for and surfaces save/auth failures instead of failing silently. On top of test.5 (auth-aware stats polling for BraiinsOS: sends your stored encrypted miner password with stats requests; asks in a dialog if none is stored; fixes empty readouts and dead pause/resume on BraiinsOS). Note: no power-target slider for BraiinsOS 22.05. Sideload only; not published to any registry.',
     es_ES:
       'COMPILACI\u00d3N DE PRUEBA. A\u00f1ade sondeo de datos con autenticaci\u00f3n: el firmware BraiinsOS (p. ej. un S9) oculta todas las estad\u00edsticas tras un login, as\u00ed que Blisspoint env\u00eda ahora tu contrase\u00f1a almacenada (cifrada) con las peticiones. Si no hay ninguna guardada, la app la pide en un di\u00e1logo. Corrige las lecturas vac\u00edas y la pausa/reanudaci\u00f3n muerta en BraiinsOS. Nota: sin slider de potencia en BraiinsOS 22.05. Incluye test.4 y test.3. Solo sideload.',
     de_DE:
