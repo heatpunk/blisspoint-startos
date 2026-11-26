@@ -15,7 +15,7 @@ export const manifest = setupManifest({
     blisspoint: {
       source: {
         dockerTag:
-          'ghcr.io/heatpunk/blisspoint:0.6.5-test.7@sha256:0f6ce3a27755d95e893e18d2ad4731f60cd00b4a88862eed432f7360aef4d1c3',
+          'ghcr.io/heatpunk/blisspoint:0.6.5-test.8@sha256:fd7387a2a6822b0a52967a8c85ddbff408bd40ee383ee6ff0ea01c8944246fa5',
       },
       arch: ['x86_64', 'aarch64'],
       emulateMissing: false,
